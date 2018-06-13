@@ -1,0 +1,2 @@
+What does an **LRS** enable?
+An LRS enables modern tracking of a wide variety of learning experiences, including real world activities, mobile apps and even job performance. Data from these experiences can be shared with other systems for reporting analytics and to support adaptive learning experiences. As the LRS collects data from a range of experiences, these sets of data can be compared and collated to evaluate the effectiveness of training programmes and learning solutions.
